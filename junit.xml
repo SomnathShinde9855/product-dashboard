@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="4" failures="0" errors="0" time="0.6538994">
+    <testsuite name="src/components/__tests__/ProductCard.test.jsx" timestamp="2026-06-07T06:51:42.501Z" hostname="FlatIron-Traini" tests="2" failures="0" errors="0" skipped="0" time="0.3378709">
+        <testcase classname="src/components/__tests__/ProductCard.test.jsx" name="ProductCard &gt; renders product information when in stock" time="0.2944773">
+        </testcase>
+        <testcase classname="src/components/__tests__/ProductCard.test.jsx" name="ProductCard &gt; renders out-of-stock state correctly" time="0.0384339">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/__tests__/ProductList.test.jsx" timestamp="2026-06-07T06:51:42.507Z" hostname="FlatIron-Traini" tests="2" failures="0" errors="0" skipped="0" time="0.3160285">
+        <testcase classname="src/components/__tests__/ProductList.test.jsx" name="ProductList &gt; shows message when no products are in stock" time="0.0685862">
+        </testcase>
+        <testcase classname="src/components/__tests__/ProductList.test.jsx" name="ProductList &gt; renders ProductCard entries when at least one product is in stock" time="0.2419214">
+        </testcase>
+    </testsuite>
+</testsuites>
